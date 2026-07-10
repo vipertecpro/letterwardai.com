@@ -1,0 +1,78 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_ed25519
+
+# Databases, exports, and backups
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.orig
+
+# Dependencies and build output
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+/bootstrap/ssr/
+
+# Runtime data and generated assets
+/storage/*.key
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/pail/
+*.log
+
+# Generated route clients
+/resources/js/actions/
+/resources/js/routes/
+/resources/js/wayfinder/
+
+# Test, analysis, and temporary files
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpstan.cache
+/.phpactor.json
+/coverage/
+/tmp/
+/temp/
+*.tmp
+*.swp
+*~
+npm-debug.log*
+yarn-error.log*
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+Homestead.json
+Homestead.yaml
+
+# Local AI-tool context and credentials
+/.codex/
+/.claude/settings.local.json
+/.ai/mcp/*.local.json
+/.factory/*.local.json
